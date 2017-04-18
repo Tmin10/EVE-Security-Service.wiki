@@ -1,1 +1,11 @@
-Welcome to the EVE-Security-Service wiki!
+# Welcome to the EVE-Security-Service wiki!
+
+EVE-Security-Service (EVESS) - special web service for EVE-online security officers and recruit officers, which main task is to automate a number of checks on the candidate's compliance to join the corporation.
+EVESS works with EVE SSO and EVE XML API. The service checks the API information on the character and risks, taking into account the requirements of the corporation
+
+EVESS based on stack of technologies, including:
+* Angular2
+* Twitter Bootstrap
+* Spring framework
+* Java
+* PostgreSQL
